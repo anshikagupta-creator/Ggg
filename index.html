@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#0a0a0a;
+  font-family:Arial;
+  color:white;
+}
+
+/* box */
+.card{
+  text-align:center;
+  padding:25px;
+  width:85%;
+  max-width:340px;
+  border-radius:20px;
+  background: rgba(255,255,255,0.05);
+  border:1px solid gold;
+  backdrop-filter: blur(10px);
+}
+
+/* title */
+h1{
+  font-size:20px;
+  color:gold;
+}
+
+/* message */
+#msg{
+  margin-top:15px;
+  font-size:14px;
+  color:#ccc;
+  min-height:60px;
+}
+
+/* button */
+button{
+  margin-top:15px;
+  padding:10px 16px;
+  border:none;
+  border-radius:20px;
+  background:gold;
+  color:black;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <h1>🎮 Birthday Surprise Game 🎉</h1>
+
+  <div id="msg">Start the surprise 👀</div>
+
+  <button onclick="next()">▶ Next Unlock</button>
+
+</div>
+
+<script>
+
+let step = 0;
+
+let messages = [
+  "✨ Welcome Dhruv... your surprise is loading...",
+  "🎂 Today is a very special day...",
+  "💛 You are an amazing person...",
+  "🚀 Wishing you success, happiness & peace...",
+  "🎉 Final Unlock...",
+  "👑 Happy Birthday Dhruv 🎂💫"
+];
+
+function next(){
+  if(step < messages.length){
+    document.getElementById("msg").innerHTML = messages[step];
+    step++;
+  }else{
+    document.getElementById("msg").innerHTML = "🎊 All surprises unlocked!";
+  }
+}
+
+</script>
+
+</body>
+</html>
